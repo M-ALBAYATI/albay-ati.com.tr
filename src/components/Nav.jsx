@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react'
 import { FiMoon, FiSun, FiMenu, FiX } from 'react-icons/fi'
+import KnightMark from './KnightMark'
 
 const sections = ['experience', 'work', 'projects', 'skills', 'contact']
 
@@ -27,7 +28,7 @@ const Nav = ({ t, onToggleLang, readPref, writePref }) => {
     <header className="nav">
       <div className="container nav-inner">
         <a href="#top" className="brand" aria-label="Mübarek Albayatı">
-          <span className="brand-mark">MA</span>
+          <KnightMark size={36} className="brand-knight" />
           <span className="brand-name">
             Mübarek <b>Albayatı</b>
           </span>

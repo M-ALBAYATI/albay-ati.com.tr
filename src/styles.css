@@ -225,17 +225,33 @@ button {
   font-weight: 600;
   letter-spacing: -0.01em;
 }
-.brand-mark {
-  display: grid;
-  place-items: center;
-  width: 32px;
-  height: 32px;
-  border-radius: 9px;
-  background: linear-gradient(135deg, var(--accent), var(--accent-2));
-  color: #fff;
-  font-family: var(--mono);
-  font-size: 12px;
-  font-weight: 600;
+.brand-knight {
+  display: block;
+  flex: none;
+  filter: drop-shadow(0 4px 10px rgba(217, 70, 239, 0.35));
+  transition: transform 0.3s;
+}
+.brand:hover .brand-knight {
+  transform: rotate(-6deg) scale(1.06);
+}
+.knight-shine {
+  animation: knightShine 6s ease-in-out infinite;
+}
+@keyframes knightShine {
+  0%,
+  70% {
+    transform: skewX(-18deg) translateX(0);
+  }
+  90%,
+  100% {
+    transform: skewX(-18deg) translateX(110px);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .knight-shine {
+    animation: none;
+    opacity: 0;
+  }
 }
 .brand-name b {
   font-weight: 600;
