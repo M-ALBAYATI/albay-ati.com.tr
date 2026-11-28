@@ -2,6 +2,7 @@ import { FaGithub, FaLinkedin } from 'react-icons/fa'
 import { FiArrowDown, FiMail } from 'react-icons/fi'
 import { links } from '../content'
 import HeroBackdrop from './HeroBackdrop'
+import TraceCard from './TraceCard'
 
 const Hero = ({ t }) => {
   const h = t.hero
@@ -43,25 +44,7 @@ const Hero = ({ t }) => {
           </ul>
         </div>
 
-        <figure className="trace" aria-label={h.traceTitle}>
-          <figcaption className="trace-head">
-            <span className="dots" aria-hidden="true">
-              <i />
-              <i />
-              <i />
-            </span>
-            <span className="mono">{h.traceTitle}</span>
-          </figcaption>
-          <ol className="trace-list">
-            {h.trace.map(([layer, tech], i) => (
-              <li key={layer} style={{ '--i': i }}>
-                <span className="trace-node" aria-hidden="true" />
-                <span className="trace-layer">{layer}</span>
-                <span className="trace-tech mono">{tech}</span>
-              </li>
-            ))}
-          </ol>
-        </figure>
+        <TraceCard title={h.traceTitle} trace={h.trace} />
       </div>
 
       <div className="container">
