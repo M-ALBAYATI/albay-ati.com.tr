@@ -17,7 +17,7 @@
       <stop offset="1" stop-color="#F0ABFC" stop-opacity="0"/>
     </linearGradient>
     <mask id="m" maskUnits="userSpaceOnUse" x="0" y="-60" width="150" height="150">
-      <g><animateTransform attributeName="transform" type="rotate" values="0 16 16;15 16 16;45 16 16;360 16 16" keyTimes="0;0.05;0.4;1" dur="4.5s" repeatCount="indefinite"/><path d="M16 16L137.2 -54" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/></g>
+      <g><animateTransform attributeName="transform" type="rotate" values="0 16 16;360 16 16" dur="4.5s" repeatCount="indefinite"/><path d="M16 16L137.2 -54" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/></g>
     </mask>
   </defs>
   <circle cx="16" cy="16" r="15" fill="url(#bg)" stroke="url(#p)" stroke-width="1.6"/>
@@ -27,28 +27,28 @@
     <path d="M16 2v28M2 16h28"/>
   </g>
   <circle cx="21" cy="11" r="1.5" fill="#FDF4FF" opacity="0">
-    <animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.7400;0.7500;0.9900;1" dur="4.5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.861;0;0;1;0.861" keyTimes="0;0.2583;0.9483;0.9583;1" dur="4.5s" repeatCount="indefinite"/>
   </circle>
   <circle cx="9" cy="10" r="1.5" fill="#FDF4FF" opacity="0">
-    <animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.7400;0.7500;0.9900;1" dur="4.5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.6861;0.6961;0.9961;1" dur="4.5s" repeatCount="indefinite"/>
   </circle>
   <circle cx="11" cy="20" r="1.5" fill="#FDF4FF" opacity="0">
-    <animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.6406;0.6506;0.8906;1" dur="4.5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.4659;0.4759;0.7759;1" dur="4.5s" repeatCount="indefinite"/>
   </circle>
   <circle cx="24" cy="15" r="1.5" fill="#FDF4FF" opacity="0">
-    <animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.1419;0.1519;0.3919;1" dur="4.5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.0535;0.0635;0.3635;1" dur="4.5s" repeatCount="indefinite"/>
   </circle>
   <circle cx="13" cy="7" r="1.5" fill="#FDF4FF" opacity="0">
-    <animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.7400;0.7500;0.9900;1" dur="4.5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.274;0;0;1;0.274" keyTimes="0;0.0821;0.7721;0.7821;1" dur="4.5s" repeatCount="indefinite"/>
   </circle>
   <circle cx="22.5" cy="21" r="1.5" fill="#FDF4FF" opacity="0">
-    <animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.4430;0.4530;0.6930;1" dur="4.5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.1777;0.1877;0.4877;1" dur="4.5s" repeatCount="indefinite"/>
   </circle>
   <circle cx="20" cy="24.5" r="1.5" fill="#FDF4FF" opacity="0">
-    <animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.4949;0.5049;0.7449;1" dur="4.5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.2533;0.2633;0.5633;1" dur="4.5s" repeatCount="indefinite"/>
   </circle>
   <g>
-    <animateTransform attributeName="transform" type="rotate" values="0 16 16;15 16 16;45 16 16;360 16 16" keyTimes="0;0.05;0.4;1" dur="4.5s" repeatCount="indefinite"/>
+    <animateTransform attributeName="transform" type="rotate" values="0 16 16;360 16 16" dur="4.5s" repeatCount="indefinite"/>
     <path d="M16 16L28.56 8.75" stroke="#FDF4FF" stroke-width="2" stroke-linecap="round"/>
   </g>
   <circle cx="16" cy="16" r="1.6" fill="#FDF4FF"/>
