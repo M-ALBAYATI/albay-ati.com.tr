@@ -1,6 +1,5 @@
 // Atlas ve JobRadar'ın kendi uygulamalarındaki başlıkları: aynı logo, aynı yazı, aynı animasyon.
 import atlasLogo from '../brands/atlas-logo.svg?raw'
-import jobradarLogo from '../brands/jobradar-logo.svg?raw'
 import '../brands/brands.css'
 
 export const AtlasBrand = () => (
@@ -35,11 +34,10 @@ export const AtlasBrand = () => (
   </div>
 )
 
+// JobRadar panelindeki logo dosyasının aynısı, panelde olduğu gibi <img> ile:
+// radar aynı hızda döner, ışın her turda "Radar" yazısının üzerinden geçer.
 export const JobRadarBrand = () => (
-  <div
-    className="brand-chip jobradar-chip"
-    role="img"
-    aria-label="JobRadar"
-    dangerouslySetInnerHTML={{ __html: jobradarLogo }}
-  />
+  <div className="brand-chip jobradar-chip">
+    <img className="jr-logo" src="/jobradar/logo.svg" alt="JobRadar" width="150" height="32" />
+  </div>
 )

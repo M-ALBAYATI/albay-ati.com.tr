@@ -1,11 +1,13 @@
 import { FaGithub, FaLinkedin } from 'react-icons/fa'
 import { FiArrowDown, FiMail } from 'react-icons/fi'
 import { links } from '../content'
+import HeroBackdrop from './HeroBackdrop'
 
 const Hero = ({ t }) => {
   const h = t.hero
   return (
     <section className="hero" id="top">
+      <HeroBackdrop />
       <div className="container hero-grid">
         <div className="hero-copy">
           <p className="eyebrow">{h.eyebrow}</p>
