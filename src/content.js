@@ -29,9 +29,9 @@ export const ui = {
       trace: [
         ['Ekran', 'Angular · React'],
         ['Web API', 'ASP.NET · REST'],
-        ['İş katmanı', '.NET Core · Clean Architecture'],
-        ['Veri erişimi', 'Entity Framework · Dapper'],
+        ['İş & veri katmanı', '.NET Core · EF · Dapper'],
         ['Veritabanı', 'Oracle · PL/SQL'],
+        ['Yayın', 'Docker · Azure DevOps'],
       ],
     },
     stats: [
@@ -200,9 +200,9 @@ export const ui = {
       trace: [
         ['Screen', 'Angular · React'],
         ['Web API', 'ASP.NET · REST'],
-        ['Business layer', '.NET Core · Clean Architecture'],
-        ['Data access', 'Entity Framework · Dapper'],
+        ['Business & data', '.NET Core · EF · Dapper'],
         ['Database', 'Oracle · PL/SQL'],
+        ['Deploy', 'Docker · Azure DevOps'],
       ],
     },
     stats: [
