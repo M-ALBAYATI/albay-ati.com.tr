@@ -225,40 +225,53 @@ button {
   font-weight: 600;
   letter-spacing: -0.01em;
 }
-.brand-knight {
-  display: block;
-  flex: none;
-  filter: drop-shadow(0 4px 10px rgba(217, 70, 239, 0.35));
-  transition: transform 0.3s;
+/* ALBAY ATI logosu */
+.aa-logo {
+  display: inline-flex;
+  align-items: baseline;
+  font-family: 'Archivo Black', 'Arial Black', sans-serif;
+  font-weight: 400;
+  font-size: 28px;
+  line-height: 1;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+  padding-top: 0.32em;
+  white-space: nowrap;
 }
-.brand:hover .brand-knight {
-  transform: rotate(-6deg) scale(1.06);
+.aa-capped {
+  position: relative;
+  display: inline-block;
 }
-.knight-shine {
-  animation: knightShine 6s ease-in-out infinite;
+.aa-cap {
+  position: absolute;
+  left: 50%;
+  top: -0.13em;
+  width: 0.74em;
+  height: auto;
+  transform: translateX(-50%) rotate(-7deg);
+  transform-origin: 50% 80%;
+  filter: drop-shadow(0 2px 2px rgba(0, 0, 0, 0.45));
+  transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
 }
-@keyframes knightShine {
-  0%,
-  70% {
-    transform: skewX(-18deg) translateX(0);
-  }
-  90%,
-  100% {
-    transform: skewX(-18deg) translateX(110px);
-  }
+.aa-knight {
+  height: 1.18em;
+  width: auto;
+  margin: 0 0 -0.03em 0.03em;
+  filter: drop-shadow(0 2px 6px rgba(217, 70, 239, 0.35));
+  transform-origin: 50% 100%;
+  transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
 }
-@media (prefers-reduced-motion: reduce) {
-  .knight-shine {
-    animation: none;
-    opacity: 0;
-  }
-}
-.brand-name b {
-  font-weight: 600;
-  background: linear-gradient(100deg, var(--accent), var(--accent-2));
+.aa-ti {
+  background: linear-gradient(100deg, #f0abfc, #c026d3);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
+}
+.brand:hover .aa-cap {
+  transform: translateX(-50%) rotate(-16deg) translateY(-0.12em);
+}
+.brand:hover .aa-knight {
+  transform: rotate(-5deg);
 }
 .nav-links {
   display: flex;
@@ -285,8 +298,8 @@ button {
   display: none;
 }
 @media (max-width: 860px) {
-  .brand-name {
-    display: none;
+  .aa-logo {
+    font-size: 21px;
   }
   .nav-actions {
     margin-left: auto;

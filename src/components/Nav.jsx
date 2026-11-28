@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import { FiMoon, FiSun, FiMenu, FiX } from 'react-icons/fi'
-import KnightMark from './KnightMark'
+import AlbayAtiLogo from './AlbayAtiLogo'
 
 const sections = ['experience', 'work', 'projects', 'skills', 'contact']
 
@@ -27,11 +27,8 @@ const Nav = ({ t, onToggleLang, readPref, writePref }) => {
   return (
     <header className="nav">
       <div className="container nav-inner">
-        <a href="#top" className="brand" aria-label="Mübarek Albayatı">
-          <KnightMark size={36} className="brand-knight" />
-          <span className="brand-name">
-            Mübarek <b>Albayatı</b>
-          </span>
+        <a href="#top" className="brand" aria-label="Albay Atı — Mübarek Albayatı">
+          <AlbayAtiLogo />
         </a>
 
         <nav className={open ? 'nav-links open' : 'nav-links'} aria-label="Ana menü">
