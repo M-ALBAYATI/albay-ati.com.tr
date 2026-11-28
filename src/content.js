@@ -118,7 +118,7 @@ export const ui = {
     jobradar: {
       kicker: 'Açık kaynak proje',
       name: 'JobRadar',
-      text: "Türkiye'deki bankaların, sigorta şirketlerinin ve yazılımda iyi ödeyen sektörlerin (savunma, fintech, e-ticaret, telekom, oyun) yazılım ilanlarını 49 kaynaktan toplayıp tek panelde yeni / güncellendi / kaldırıldı olarak gösteren araç.",
+      text: "Türkiye'deki bankaların, sigorta şirketlerinin ve yazılımda önde gelen sektörlerin (savunma, fintech, e-ticaret, telekom, oyun) yazılım ilanlarını 49 kaynaktan toplayıp tek panelde yeni / güncellendi / kaldırıldı olarak gösteren araç.",
       points: [
         ['Tarayıcılar', 'Workday, Oracle HCM, Lever, iCIMS, Kariyer.net ve LinkedIn gibi kaynaklar için bağlayıcılar; 100+ şirket, günde iki tur ve kapanan ilan doğrulaması.'],
         ['Akıllı sıralama', 'İlanlar bildiğim teknolojilere göre puanlanıyor; alan, kıdem ve stack sınıflandırması, emin olunmayan ilanlarda Claude ile ikinci görüş.'],
@@ -290,7 +290,7 @@ export const ui = {
     jobradar: {
       kicker: 'Open source project',
       name: 'JobRadar',
-      text: 'Collects software job postings from 49 sources (Turkish banks, insurers and well-paying sectors such as defense, fintech, e-commerce, telecom and gaming) and shows them in one dashboard as new / updated / removed.',
+      text: 'Collects software job postings from 49 sources (Turkish banks, insurers and leading sectors such as defense, fintech, e-commerce, telecom and gaming) and shows them in one dashboard as new / updated / removed.',
       points: [
         ['Crawlers', 'Connectors for Workday, Oracle HCM, Lever, iCIMS, Kariyer.net, LinkedIn and more; 100+ companies, two runs a day and closed-posting checks.'],
         ['Smart ranking', 'Postings are scored by the technologies I know; area, seniority and stack classification, with a second opinion from Claude on uncertain ones.'],
