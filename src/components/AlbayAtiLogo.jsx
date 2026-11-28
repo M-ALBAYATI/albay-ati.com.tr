@@ -1,4 +1,4 @@
-// "ALBAY ATI" logosu: ALBAY'ın A'sı albay kasketi takıyor, ATI'nın A'sı satranç atı.
+// "ALBAY ATI" logosu: ALBAY'ın A'sı albay kasketi takıyor, ATI'nın A'sı yeleli at başı.
 // Harfler gerçek metin olduğu için yazı tipi değişse de kasket A'nın üstünde kalır.
 const AlbayAtiLogo = ({ className = '' }) => (
   <span className={`aa-logo ${className}`} aria-hidden="true">
@@ -7,7 +7,7 @@ const AlbayAtiLogo = ({ className = '' }) => (
       <img className="aa-cap" src="/brand/cap.svg" alt="" width="64" height="44" />
     </span>
     LBAY
-    <img className="aa-knight" src="/brand/knight.svg" alt="" width="120" height="160" />
+    <img className="aa-knight" src="/brand/horse.svg" alt="" width="857" height="904" />
     <span className="aa-ti">TI</span>
   </span>
 )
