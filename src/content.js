@@ -21,8 +21,8 @@ export const ui = {
     hero: {
       eyebrow: 'C# / .NET Full Stack Developer · Angular · React',
       hello: 'Merhaba, ben Mübarek.',
-      title: 'Kurumsal sağlık yazılımlarını ekrandan veritabanına kadar uçtan uca geliştiriyorum.',
-      lead: "Acıbadem Sağlık Grubu'nda .NET, Angular ve Oracle PL/SQL ile klinik, ERP ve entegrasyon uygulamaları geliştiriyorum. İstanbul'da yaşıyorum.",
+      title: 'Arayüzden API’ye, veritabanına kadar uçtan uca yazılım geliştiriyorum.',
+      lead: "Acıbadem Sağlık Grubu'nda Full Stack Developer'ım. C# / .NET, Angular, React ve Oracle PL/SQL ile yeni modüller, kullanıcı arayüzleri, RESTful API'ler ve servis entegrasyonları geliştiriyorum. İstanbul'da yaşıyorum.",
       ctaProjects: 'Projelerime bak',
       ctaContact: 'İletişime geç',
       traceTitle: 'Bir tıklamanın yolu',
@@ -36,7 +36,7 @@ export const ui = {
     },
     stats: [
       ['2024', "yılından beri Acıbadem'de"],
-      ['4', 'kurumsal sağlık uygulaması'],
+      ['4', 'kurumsal projede uçtan uca'],
       ['20+', 'React projesi'],
       ['3', 'dil: TR · AR · EN'],
     ],
@@ -177,8 +177,8 @@ export const ui = {
     hero: {
       eyebrow: 'C# / .NET Full Stack Developer · Angular · React',
       hello: "Hi, I'm Mübarek.",
-      title: 'I build enterprise healthcare software end to end, from the screen down to the database.',
-      lead: 'At Acıbadem Healthcare Group I develop clinical, ERP and integration applications with .NET, Angular and Oracle PL/SQL. Based in Istanbul.',
+      title: 'I build software end to end, from the interface to the API to the database.',
+      lead: "I'm a Full Stack Developer at Acıbadem Healthcare Group, building new modules, user interfaces, RESTful APIs and service integrations with C# / .NET, Angular, React and Oracle PL/SQL. Based in Istanbul.",
       ctaProjects: 'See my projects',
       ctaContact: 'Get in touch',
       traceTitle: 'The path of a click',
@@ -192,7 +192,7 @@ export const ui = {
     },
     stats: [
       ['2024', 'joined Acıbadem'],
-      ['4', 'enterprise healthcare apps'],
+      ['4', 'enterprise projects, end to end'],
       ['20+', 'React projects'],
       ['3', 'languages: TR · AR · EN'],
     ],

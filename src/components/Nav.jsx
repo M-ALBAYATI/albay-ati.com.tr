@@ -28,7 +28,9 @@ const Nav = ({ t, onToggleLang, readPref, writePref }) => {
       <div className="container nav-inner">
         <a href="#top" className="brand" aria-label="Mübarek Albayatı">
           <span className="brand-mark">MA</span>
-          <span className="brand-name">Mübarek Albayatı</span>
+          <span className="brand-name">
+            Mübarek <b>Albayatı</b>
+          </span>
         </a>
 
         <nav className={open ? 'nav-links open' : 'nav-links'} aria-label="Ana menü">
