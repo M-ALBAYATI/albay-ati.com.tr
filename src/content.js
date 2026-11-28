@@ -115,6 +115,19 @@ export const ui = {
       demo: 'Canlı demo',
       source: 'Kaynak kod',
     },
+    jobradar: {
+      kicker: 'Kişisel araç',
+      name: 'JobRadar',
+      text: "Türkiye'deki bankaların, sigorta şirketlerinin ve yazılımda iyi ödeyen sektörlerin (savunma, fintech, e-ticaret, telekom, oyun) yazılım ilanlarını 49 kaynaktan toplayıp tek panelde yeni / güncellendi / kaldırıldı olarak gösteren araç.",
+      points: [
+        ['Tarayıcılar', 'Workday, Oracle HCM, Lever, iCIMS, Kariyer.net ve LinkedIn gibi kaynaklar için bağlayıcılar; 100+ şirket, günde iki tur ve kapanan ilan doğrulaması.'],
+        ['Akıllı sıralama', 'İlanlar bildiğim teknolojilere göre puanlanıyor; alan, kıdem ve stack sınıflandırması, emin olunmayan ilanlarda Claude ile ikinci görüş.'],
+        ['Panel', 'Tam metin arama, filtreler, şirket trendleri, ilan ömrü raporları ve kaynak sağlığı ekranları.'],
+        ['Bildirim ve başvuru', 'Sabah özeti e-posta ve Telegram ile gelir; Claude ilana özel ön yazı ve form cevabı taslağı hazırlar.'],
+      ],
+      tags: ['Python 3.12', 'httpx', 'SQLite + FTS5', 'SQLAlchemy', 'Alembic', 'Streamlit', 'Playwright', 'Claude API'],
+      note: 'Kişisel proje; kaynak kodu gizli.',
+    },
     side: {
       kicker: 'Yan projeler',
       title: '.NET tarafı',
@@ -271,6 +284,19 @@ export const ui = {
       demo: 'Live demo',
       source: 'Source code',
     },
+    jobradar: {
+      kicker: 'Personal tool',
+      name: 'JobRadar',
+      text: 'Collects software job postings from 49 sources (Turkish banks, insurers and well-paying sectors such as defense, fintech, e-commerce, telecom and gaming) and shows them in one dashboard as new / updated / removed.',
+      points: [
+        ['Crawlers', 'Connectors for Workday, Oracle HCM, Lever, iCIMS, Kariyer.net, LinkedIn and more; 100+ companies, two runs a day and closed-posting checks.'],
+        ['Smart ranking', 'Postings are scored by the technologies I know; area, seniority and stack classification, with a second opinion from Claude on uncertain ones.'],
+        ['Dashboard', 'Full-text search, filters, company trends, posting lifetime reports and source health screens.'],
+        ['Alerts and applying', 'A morning digest arrives by email and Telegram; Claude drafts a tailored cover letter and form answers.'],
+      ],
+      tags: ['Python 3.12', 'httpx', 'SQLite + FTS5', 'SQLAlchemy', 'Alembic', 'Streamlit', 'Playwright', 'Claude API'],
+      note: 'Personal project; source code is private.',
+    },
     side: {
       kicker: 'Side projects',
       title: 'On the .NET side',
@@ -324,11 +350,18 @@ export const ui = {
 export const atlas = {
   demo: 'https://m-albayati.github.io/Atlas/',
   source: 'https://github.com/M-ALBAYATI/Atlas',
-  logo: '/atlas/atlas-logo.svg',
   shots: [
     { src: '/atlas/genel.jpg', alt: 'Atlas — genel yönetici paneli' },
     { src: '/atlas/cm-ekran-tablo.jpg', alt: 'Atlas — ekrandan tabloya kod haritası' },
     { src: '/atlas/jira-genel.jpg', alt: 'Atlas — Jira genel görünüm' },
+  ],
+}
+
+export const jobradar = {
+  shots: [
+    { src: '/jobradar/bugun.jpg', alt: 'JobRadar — Bugün ekranı, bildiklerime göre sıralı ilanlar' },
+    { src: '/jobradar/kart.jpg', alt: 'JobRadar — Tüm ilanlar, kart görünümü' },
+    { src: '/jobradar/raporlar.jpg', alt: 'JobRadar — Şirket ve teknoloji trendi raporu' },
   ],
 }
 

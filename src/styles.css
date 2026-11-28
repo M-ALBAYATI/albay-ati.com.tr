@@ -713,14 +713,76 @@ button {
 }
 
 /* ============ Featured (Atlas) ============ */
-.featured {
+.featured.tinted {
   background: var(--bg-sunk);
+}
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+/* Her proje kendi renginde: Atlas mor/pembe, JobRadar fuşya */
+.theme-atlas {
+  --accent: #7c3aed;
+  --accent-2: #db2777;
+  --accent-text: #6d28d9;
+  --accent-soft: #ede9fe;
+}
+.theme-jobradar {
+  --accent: #c026d3;
+  --accent-2: #9333ea;
+  --accent-text: #a21caf;
+  --accent-soft: #fae8ff;
+}
+:root[data-theme='dark'] .theme-atlas {
+  --accent: #8b5cf6;
+  --accent-2: #f472b6;
+  --accent-text: #c4b5fd;
+  --accent-soft: #2a1d4d;
+}
+:root[data-theme='dark'] .theme-jobradar {
+  --accent: #d946ef;
+  --accent-2: #a855f7;
+  --accent-text: #f0abfc;
+  --accent-soft: #3b1747;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) .theme-atlas {
+    --accent: #8b5cf6;
+    --accent-2: #f472b6;
+    --accent-text: #c4b5fd;
+    --accent-soft: #2a1d4d;
+  }
+  :root:not([data-theme='light']) .theme-jobradar {
+    --accent: #d946ef;
+    --accent-2: #a855f7;
+    --accent-text: #f0abfc;
+    --accent-soft: #3b1747;
+  }
+}
+.featured-points div {
+  border-image: linear-gradient(180deg, var(--accent), var(--accent-2)) 1;
+}
+.featured .tags li {
+  border-color: color-mix(in srgb, var(--accent) 30%, var(--line));
 }
 .featured-card {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
   gap: 48px;
   align-items: start;
+}
+.featured-card.reverse {
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+}
+.featured-card.reverse .featured-media {
+  order: -1;
+}
+.featured .private-note {
+  margin-top: 20px;
 }
 .featured-title {
   display: flex;
@@ -811,7 +873,8 @@ button {
   border-color: var(--accent);
 }
 @media (max-width: 900px) {
-  .featured-card {
+  .featured-card,
+  .featured-card.reverse {
     grid-template-columns: 1fr;
     gap: 36px;
   }

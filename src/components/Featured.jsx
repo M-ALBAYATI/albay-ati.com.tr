@@ -1,21 +1,24 @@
 import { useState } from 'react'
 import { FaGithub } from 'react-icons/fa'
-import { FiArrowUpRight } from 'react-icons/fi'
-import { atlas } from '../content'
+import { FiArrowUpRight, FiLock } from 'react-icons/fi'
 import { Tags } from './Section'
 
-const Featured = ({ t }) => {
+// Öne çıkan proje bloğu: Atlas ve JobRadar aynı bileşeni kullanır.
+// media: { shots, demo?, source? }  —  brand: projenin kendi başlığı (Brands.jsx)
+// t: metinler (kicker, name, text, points, tags, demo?, source?, note?)
+const Featured = ({ id, t, media, brand, reverse = false, tinted = true }) => {
   const [shot, setShot] = useState(0)
+  const current = media.shots[shot]
+  const mainHref = media.demo || media.source
+
   return (
-    <section className="section featured" id="atlas">
+    <section className={`section featured theme-${id}${tinted ? ' tinted' : ''}`} id={id}>
       <div className="container">
-        <div className="featured-card">
+        <div className={reverse ? 'featured-card reverse' : 'featured-card'}>
           <div className="featured-copy">
             <p className="kicker">{t.kicker}</p>
-            <div className="featured-title">
-              <img src={atlas.logo} alt="" width="56" height="56" />
-              <h2>{t.name}</h2>
-            </div>
+            <h2 className="sr-only">{t.name}</h2>
+            {brand}
             <p className="featured-text">{t.text}</p>
             <dl className="featured-points">
               {t.points.map(([title, text]) => (
@@ -26,22 +29,39 @@ const Featured = ({ t }) => {
               ))}
             </dl>
             <Tags items={t.tags} />
-            <div className="featured-cta">
-              <a className="btn btn-primary" href={atlas.demo} target="_blank" rel="noreferrer">
-                {t.demo} <FiArrowUpRight />
-              </a>
-              <a className="btn btn-ghost" href={atlas.source} target="_blank" rel="noreferrer">
-                <FaGithub /> {t.source}
-              </a>
-            </div>
+            {(media.demo || media.source) && (
+              <div className="featured-cta">
+                {media.demo && (
+                  <a className="btn btn-primary" href={media.demo} target="_blank" rel="noreferrer">
+                    {t.demo} <FiArrowUpRight />
+                  </a>
+                )}
+                {media.source && (
+                  <a className="btn btn-ghost" href={media.source} target="_blank" rel="noreferrer">
+                    <FaGithub /> {t.source}
+                  </a>
+                )}
+              </div>
+            )}
+            {t.note && (
+              <p className="private-note">
+                <FiLock aria-hidden="true" /> {t.note}
+              </p>
+            )}
           </div>
 
           <div className="featured-media">
-            <a href={atlas.demo} target="_blank" rel="noreferrer" className="shot-main">
-              <img src={atlas.shots[shot].src} alt={atlas.shots[shot].alt} loading="lazy" />
-            </a>
+            {mainHref ? (
+              <a href={mainHref} target="_blank" rel="noreferrer" className="shot-main">
+                <img src={current.src} alt={current.alt} loading="lazy" />
+              </a>
+            ) : (
+              <div className="shot-main">
+                <img src={current.src} alt={current.alt} loading="lazy" />
+              </div>
+            )}
             <div className="shot-thumbs" role="tablist">
-              {atlas.shots.map((s, i) => (
+              {media.shots.map((s, i) => (
                 <button
                   key={s.src}
                   role="tab"
