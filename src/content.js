@@ -342,9 +342,9 @@ export const reactProjects = [
   { title: 'Tailwind Portfolio', img: '/projects/tailwind-portfolio.webp', url: 'https://react-tailwind-portfolio-m-albayati.netlify.app/', source: 'https://github.com/M-ALBAYATI/React.js_Tailwind-Portfolio', tags: ['React', 'Tailwind CSS'] },
   { title: 'Gemini Clone', img: '/projects/gemini.webp', url: 'https://react-gemini-clone-m-albayati.netlify.app/', source: mini, tags: ['React', 'Gemini API'] },
   { title: 'Contentful CMS', img: '/projects/contentful-cms.webp', url: 'https://react-contentful-m-albayati.netlify.app/', source: 'https://github.com/M-ALBAYATI/React.js_Contentful-CMS', tags: ['React', 'Contentful'] },
-  { title: 'Burger Website', img: '/projects/burger.jpg', url: null, source: 'https://github.com/M-ALBAYATI/React.js_Burger-Website', tags: ['React', 'MUI', 'React Router'] },
-  { title: 'Image Search', img: '/projects/search-image.jpg', url: null, source: 'https://github.com/M-ALBAYATI/React.js_Search-Image-Project', tags: ['React', 'Axios', 'Unsplash API'] },
-  { title: 'Form Validation', img: '/projects/form.jpg', url: null, source: 'https://github.com/M-ALBAYATI/React.js_Form-Project', tags: ['React', 'Formik', 'Yup'] },
+  { title: 'Burger Website', img: '/projects/burger.jpg', url: 'https://react-burger-website-m-albayati.netlify.app/', source: 'https://github.com/M-ALBAYATI/React.js_Burger-Website', tags: ['React', 'MUI', 'React Router'] },
+  { title: 'Image Search', img: '/projects/search-image.jpg', url: 'https://react-image-search-m-albayati.netlify.app/', source: 'https://github.com/M-ALBAYATI/React.js_Search-Image-Project', tags: ['React', 'Axios', 'Unsplash API'] },
+  { title: 'Form Validation', img: '/projects/form.jpg', url: 'https://react-form-m-albayati.netlify.app/', source: 'https://github.com/M-ALBAYATI/React.js_Form-Project', tags: ['React', 'Formik', 'Yup'] },
 ]
 
 // Küçük alıştırma projeleri (açılır listede gösterilir)
@@ -370,7 +370,7 @@ export const miniProjects = [
     {
       title: 'Bootstrap One Page',
       img: '/projects/bootstrap-one-page.jpg',
-      url: null,
+      url: 'https://bootstrap-one-page-m-albayati.netlify.app/',
       source: 'https://github.com/M-ALBAYATI/one-page-project-bootstrap',
     },
   ])
