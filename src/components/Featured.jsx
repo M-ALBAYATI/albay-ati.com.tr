@@ -60,7 +60,11 @@ const Featured = ({ id, t, media, brand, reverse = false, tinted = true }) => {
                 <img src={current.src} alt={current.alt} loading="lazy" />
               </div>
             )}
-            <div className="shot-thumbs" role="tablist">
+            <div
+              className="shot-thumbs"
+              role="tablist"
+              style={{ gridTemplateColumns: `repeat(${media.shots.length}, 1fr)` }}
+            >
               {media.shots.map((s, i) => (
                 <button
                   key={s.src}

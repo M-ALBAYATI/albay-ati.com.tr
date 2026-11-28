@@ -116,7 +116,7 @@ export const ui = {
       source: 'Kaynak kod',
     },
     jobradar: {
-      kicker: 'Kişisel araç',
+      kicker: 'Açık kaynak proje',
       name: 'JobRadar',
       text: "Türkiye'deki bankaların, sigorta şirketlerinin ve yazılımda iyi ödeyen sektörlerin (savunma, fintech, e-ticaret, telekom, oyun) yazılım ilanlarını 49 kaynaktan toplayıp tek panelde yeni / güncellendi / kaldırıldı olarak gösteren araç.",
       points: [
@@ -126,7 +126,8 @@ export const ui = {
         ['Bildirim ve başvuru', 'Sabah özeti e-posta ve Telegram ile gelir; Claude ilana özel ön yazı ve form cevabı taslağı hazırlar.'],
       ],
       tags: ['Python 3.12', 'httpx', 'SQLite + FTS5', 'SQLAlchemy', 'Alembic', 'Streamlit', 'Playwright', 'Claude API'],
-      note: 'Kişisel proje; kaynak kodu gizli.',
+      demo: 'Proje tanıtımı',
+      source: 'Kaynak kod',
     },
     side: {
       kicker: 'Yan projeler',
@@ -287,7 +288,7 @@ export const ui = {
       source: 'Source code',
     },
     jobradar: {
-      kicker: 'Personal tool',
+      kicker: 'Open source project',
       name: 'JobRadar',
       text: 'Collects software job postings from 49 sources (Turkish banks, insurers and well-paying sectors such as defense, fintech, e-commerce, telecom and gaming) and shows them in one dashboard as new / updated / removed.',
       points: [
@@ -297,7 +298,8 @@ export const ui = {
         ['Alerts and applying', 'A morning digest arrives by email and Telegram; Claude drafts a tailored cover letter and form answers.'],
       ],
       tags: ['Python 3.12', 'httpx', 'SQLite + FTS5', 'SQLAlchemy', 'Alembic', 'Streamlit', 'Playwright', 'Claude API'],
-      note: 'Personal project; source code is private.',
+      demo: 'Project overview',
+      source: 'Source code',
     },
     side: {
       kicker: 'Side projects',
@@ -362,9 +364,12 @@ export const atlas = {
 }
 
 export const jobradar = {
+  demo: 'https://m-albayati.github.io/JobRadar/',
+  source: 'https://github.com/M-ALBAYATI/JobRadar',
   shots: [
     { src: '/jobradar/bugun.jpg', alt: 'JobRadar — Bugün ekranı, bildiklerime göre sıralı ilanlar' },
-    { src: '/jobradar/kart.jpg', alt: 'JobRadar — Tüm ilanlar, kart görünümü' },
+    { src: '/jobradar/ilanlar-kart.jpg', alt: 'JobRadar — Tüm ilanlar, kart görünümü' },
+    { src: '/jobradar/ilan-detay.jpg', alt: 'JobRadar — İlan detayı ve yapay zekâ özeti' },
     { src: '/jobradar/raporlar.jpg', alt: 'JobRadar — Şirket ve teknoloji trendi raporu' },
   ],
 }
