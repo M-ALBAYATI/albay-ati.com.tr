@@ -1,11 +1,9 @@
 import { useEffect, useState } from 'react'
-import { atlas, jobradar, ui } from './content'
+import { ui } from './content'
 import Nav from './components/Nav'
 import Hero from './components/Hero'
 import Experience from './components/Experience'
 import Work from './components/Work'
-import Featured from './components/Featured'
-import { AtlasBrand, JobRadarBrand } from './components/Brands'
 import Projects from './components/Projects'
 import Skills from './components/Skills'
 import Contact from './components/Contact'
@@ -49,15 +47,6 @@ const App = () => {
         <Hero t={t} />
         <Experience t={t.experience} />
         <Work t={t.work} />
-        <Featured id="atlas" t={t.featured} media={atlas} brand={<AtlasBrand />} />
-        <Featured
-          id="jobradar"
-          t={t.jobradar}
-          media={jobradar}
-          brand={<JobRadarBrand />}
-          reverse
-          tinted={false}
-        />
         <Projects t={t} lang={lang} />
         <Skills t={t.skills} />
         <Contact t={t.contact} />

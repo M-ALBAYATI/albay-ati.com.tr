@@ -103,7 +103,7 @@ export const ui = {
     },
     featured: {
       ai: 'Yapay zekâ ile geliştirildi · Claude Code',
-      kicker: 'Öne çıkan proje',
+      kicker: 'Hastane yazılımı · vitrin',
       name: 'Atlas',
       text: 'Büyük bir hastane bilgi sistemi için kod haritası, Jira paneli ve yapay zekâ ile test otomasyonu. Canlı demo sahte veriyle çalışır.',
       points: [
@@ -129,6 +129,23 @@ export const ui = {
       ],
       tags: ['Python 3.12', 'httpx', 'SQLite + FTS5', 'SQLAlchemy', 'Alembic', 'Streamlit', 'Playwright', 'Claude API'],
       demo: 'Proje tanıtımı',
+      source: 'Kaynak kod',
+    },
+    showcase: {
+      kicker: 'Projeler',
+      title: 'Öne çıkan projeler',
+    },
+    portfolio3d: {
+      kicker: 'Frontend projesi · 2024',
+      name: '3D Portfolio',
+      text: 'Three.js ile hazırlanmış 3B sahneler ve animasyonlarla çalışan tek sayfa geliştirici portfolyosu.',
+      points: [
+        ['3B sahneler', 'React Three Fiber ve drei ile bilgisayar modeli, dönen dünya, yıldız alanı ve teknoloji topları.'],
+        ['Animasyon', 'Framer Motion ile bölüm geçişleri, eğilen proje kartları ve dikey deneyim zaman çizelgesi.'],
+        ['İletişim formu', 'EmailJS ile sunucusuz e-posta gönderimi.'],
+      ],
+      tags: ['React', 'Three.js', 'React Three Fiber', 'Framer Motion', 'Tailwind CSS', 'EmailJS'],
+      demo: 'Canlı demo',
       source: 'Kaynak kod',
     },
     side: {
@@ -280,7 +297,7 @@ export const ui = {
     },
     featured: {
       ai: 'Built with AI · Claude Code',
-      kicker: 'Featured project',
+      kicker: 'Hospital software · showcase',
       name: 'Atlas',
       text: 'Code map, Jira dashboard and AI-driven test automation for a large hospital information system. The live demo runs on fake data.',
       points: [
@@ -306,6 +323,23 @@ export const ui = {
       ],
       tags: ['Python 3.12', 'httpx', 'SQLite + FTS5', 'SQLAlchemy', 'Alembic', 'Streamlit', 'Playwright', 'Claude API'],
       demo: 'Project overview',
+      source: 'Source code',
+    },
+    showcase: {
+      kicker: 'Projects',
+      title: 'Featured projects',
+    },
+    portfolio3d: {
+      kicker: 'Frontend project · 2024',
+      name: '3D Portfolio',
+      text: 'A single-page developer portfolio built around Three.js 3D scenes and animations.',
+      points: [
+        ['3D scenes', 'A computer model, a spinning globe, a star field and tech balls with React Three Fiber and drei.'],
+        ['Animation', 'Section transitions with Framer Motion, tilting project cards and a vertical experience timeline.'],
+        ['Contact form', 'Serverless email delivery with EmailJS.'],
+      ],
+      tags: ['React', 'Three.js', 'React Three Fiber', 'Framer Motion', 'Tailwind CSS', 'EmailJS'],
+      demo: 'Live demo',
       source: 'Source code',
     },
     side: {
@@ -384,11 +418,17 @@ export const jobradar = {
   ],
 }
 
+// Öne çıkan projelerin üçüncüsü (Atlas ve JobRadar'ın yanında)
+export const portfolio3d = {
+  demo: 'https://react-3d-portfolio-m-albayati.netlify.app/',
+  source: 'https://github.com/M-ALBAYATI/React.js_3D-Developer-Portfolio',
+  shots: [{ src: '/projects/3d-portfolio.webp', alt: '3D Portfolio — ana sayfadaki 3B bilgisayar sahnesi' }],
+}
+
 const mini = 'https://github.com/M-ALBAYATI/React.js_Mini-Projects'
 
 // Büyük React projeleri (üstte kart olarak gösterilir)
 export const reactProjects = [
-  { title: '3D Portfolio', date: '2024-04', img: '/projects/3d-portfolio.webp', url: 'https://react-3d-portfolio-m-albayati.netlify.app/', source: 'https://github.com/M-ALBAYATI/React.js_3D-Developer-Portfolio', tags: ['React', 'Three.js'] },
   { title: 'Comfy Store', date: '2024-04', img: '/projects/store.webp', url: 'https://react-comfy-store-m-albayati.netlify.app/', source: 'https://github.com/M-ALBAYATI/React.js_Comfy-Store', tags: ['React', 'Redux Toolkit', 'React Router'] },
   { title: 'Mix Master', date: '2024-04', img: '/projects/mix-master.webp', url: 'https://react-cocktails-m-albayati.netlify.app/', source: 'https://github.com/M-ALBAYATI/React.js_MixMaster-Project', tags: ['React', 'React Query', 'React Router'] },
   { title: 'Tailwind Portfolio', date: '2024-04', img: '/projects/tailwind-portfolio.webp', url: 'https://react-tailwind-portfolio-m-albayati.netlify.app/', source: 'https://github.com/M-ALBAYATI/React.js_Tailwind-Portfolio', tags: ['React', 'Tailwind CSS'] },

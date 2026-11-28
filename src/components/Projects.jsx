@@ -1,7 +1,9 @@
 import { useState } from 'react'
 import { FaGithub } from 'react-icons/fa'
 import { FiArrowUpRight, FiChevronDown } from 'react-icons/fi'
-import { miniProjects, reactProjects } from '../content'
+import { atlas, jobradar, miniProjects, portfolio3d, reactProjects } from '../content'
+import { AtlasBrand, JobRadarBrand } from './Brands'
+import Featured from './Featured'
 import Section, { Tags } from './Section'
 
 // '2024-04' → "Nis 2024" / "Apr 2024"
@@ -46,21 +48,30 @@ const Projects = ({ t, lang }) => {
   const visible = showAll ? archive : archive.slice(0, 8)
 
   return (
-    <Section id="projects" kicker={s.kicker} title={s.title}>
-      <div className="side-grid">
-        {s.items.map((item) => (
-          <a key={item.name} className="card side-card" href={item.url} target="_blank" rel="noreferrer">
-            <div>
-              <div className="project-head">
-                <h4>{item.name}</h4>
-                <span className="date-badge mono">{formatDate(item.date, lang)}</span>
+    <Section id="projects" kicker={t.showcase.kicker} title={t.showcase.title}>
+      {/* En iyi 3 proje, tek başlık altında */}
+      <Featured id="atlas" t={t.featured} media={atlas} brand={<AtlasBrand />} />
+      <Featured id="jobradar" t={t.jobradar} media={jobradar} brand={<JobRadarBrand />} reverse />
+      <Featured id="portfolio3d" t={t.portfolio3d} media={portfolio3d} />
+
+      <div className="side">
+        <p className="kicker">{s.kicker}</p>
+        <h3 className="sub-title">{s.title}</h3>
+        <div className="side-grid">
+          {s.items.map((item) => (
+            <a key={item.name} className="card side-card" href={item.url} target="_blank" rel="noreferrer">
+              <div>
+                <div className="project-head">
+                  <h4>{item.name}</h4>
+                  <span className="date-badge mono">{formatDate(item.date, lang)}</span>
+                </div>
+                <p>{item.text}</p>
+                <Tags items={item.tags} />
               </div>
-              <p>{item.text}</p>
-              <Tags items={item.tags} />
-            </div>
-            <FaGithub className="side-icon" aria-hidden="true" />
-          </a>
-        ))}
+              <FaGithub className="side-icon" aria-hidden="true" />
+            </a>
+          ))}
+        </div>
       </div>
 
       <div className="archive">
