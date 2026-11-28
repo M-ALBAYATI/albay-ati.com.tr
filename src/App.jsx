@@ -58,7 +58,7 @@ const App = () => {
           reverse
           tinted={false}
         />
-        <Projects t={t} />
+        <Projects t={t} lang={lang} />
         <Skills t={t.skills} />
         <Contact t={t.contact} />
       </main>

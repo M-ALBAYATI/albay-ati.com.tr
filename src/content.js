@@ -37,7 +37,7 @@ export const ui = {
     stats: [
       ['2024', "yılından beri Acıbadem'de"],
       ['4', 'kurumsal projede uçtan uca'],
-      ['20+', 'React projesi'],
+      ['2', 'açık kaynak proje: Atlas · JobRadar'],
       ['3', 'dil: TR · AR · EN'],
     ],
     experience: {
@@ -102,6 +102,7 @@ export const ui = {
       ],
     },
     featured: {
+      ai: 'Yapay zekâ ile geliştirildi · Claude Code',
       kicker: 'Öne çıkan proje',
       name: 'Atlas',
       text: 'Büyük bir hastane bilgi sistemi için kod haritası, Jira paneli ve yapay zekâ ile test otomasyonu. Canlı demo sahte veriyle çalışır.',
@@ -116,6 +117,7 @@ export const ui = {
       source: 'Kaynak kod',
     },
     jobradar: {
+      ai: 'Yapay zekâ ile geliştirildi · Claude Code',
       kicker: 'Açık kaynak proje',
       name: 'JobRadar',
       text: "Türkiye'deki bankaların, sigorta şirketlerinin ve yazılımda önde gelen sektörlerin (savunma, fintech, e-ticaret, telekom, oyun) yazılım ilanlarını 49 kaynaktan toplayıp tek panelde yeni / güncellendi / kaldırıldı olarak gösteren araç.",
@@ -130,29 +132,32 @@ export const ui = {
       source: 'Kaynak kod',
     },
     side: {
-      kicker: 'Yan projeler',
-      title: '.NET tarafı',
+      kicker: 'Diğer projeler',
+      title: '.NET çalışmaları',
       items: [
         {
           name: 'Net8 Clean Architecture Practices',
           text: 'Domain / Application / Persistence katmanlarıyla .NET 8 Web API.',
           url: 'https://github.com/M-ALBAYATI/Net8-CleanArchitecture-Practices',
+          date: '2025-06',
           tags: ['.NET 8', 'Web API', 'Clean Architecture'],
         },
         {
           name: 'Online Ticari Otomasyon',
           text: 'Stok, satış ve müşteri yönetimi için ASP.NET MVC 5 uygulaması.',
           url: 'https://github.com/M-ALBAYATI/Asp.net-MVC5_Online-Ticari-Otomasyon',
+          date: '2024-05',
           tags: ['ASP.NET MVC 5', 'C#', 'Entity Framework'],
         },
       ],
     },
     react: {
-      kicker: 'React projeleri',
-      title: 'Frontend çalışmaları',
+      kicker: 'Arşiv',
+      title: 'Eski çalışmalar',
+      note: 'Yazılıma geçiş sürecinde (2024) öğrenmek için yaptığım küçük React projeleri.',
       live: 'Canlı',
       source: 'Kod',
-      showAll: 'Tüm mini projeleri göster',
+      showAll: 'Tümünü göster',
       showLess: 'Daha az göster',
       mini: 'Mini projeler',
     },
@@ -209,7 +214,7 @@ export const ui = {
     stats: [
       ['2024', 'joined Acıbadem'],
       ['4', 'enterprise projects, end to end'],
-      ['20+', 'React projects'],
+      ['2', 'open source projects: Atlas · JobRadar'],
       ['3', 'languages: TR · AR · EN'],
     ],
     experience: {
@@ -274,6 +279,7 @@ export const ui = {
       ],
     },
     featured: {
+      ai: 'Built with AI · Claude Code',
       kicker: 'Featured project',
       name: 'Atlas',
       text: 'Code map, Jira dashboard and AI-driven test automation for a large hospital information system. The live demo runs on fake data.',
@@ -288,6 +294,7 @@ export const ui = {
       source: 'Source code',
     },
     jobradar: {
+      ai: 'Built with AI · Claude Code',
       kicker: 'Open source project',
       name: 'JobRadar',
       text: 'Collects software job postings from 49 sources (Turkish banks, insurers and leading sectors such as defense, fintech, e-commerce, telecom and gaming) and shows them in one dashboard as new / updated / removed.',
@@ -302,29 +309,32 @@ export const ui = {
       source: 'Source code',
     },
     side: {
-      kicker: 'Side projects',
-      title: 'On the .NET side',
+      kicker: 'Other projects',
+      title: '.NET work',
       items: [
         {
           name: 'Net8 Clean Architecture Practices',
           text: '.NET 8 Web API with Domain / Application / Persistence layers.',
           url: 'https://github.com/M-ALBAYATI/Net8-CleanArchitecture-Practices',
+          date: '2025-06',
           tags: ['.NET 8', 'Web API', 'Clean Architecture'],
         },
         {
           name: 'Online Commerce Automation',
           text: 'ASP.NET MVC 5 app for inventory, sales and customer management.',
           url: 'https://github.com/M-ALBAYATI/Asp.net-MVC5_Online-Ticari-Otomasyon',
+          date: '2024-05',
           tags: ['ASP.NET MVC 5', 'C#', 'Entity Framework'],
         },
       ],
     },
     react: {
-      kicker: 'React projects',
-      title: 'Frontend work',
+      kicker: 'Archive',
+      title: 'Earlier work',
+      note: 'Small React projects I built while learning, during my move into software (2024).',
       live: 'Live',
       source: 'Code',
-      showAll: 'Show all mini projects',
+      showAll: 'Show all',
       showLess: 'Show less',
       mini: 'Mini projects',
     },
@@ -378,15 +388,15 @@ const mini = 'https://github.com/M-ALBAYATI/React.js_Mini-Projects'
 
 // Büyük React projeleri (üstte kart olarak gösterilir)
 export const reactProjects = [
-  { title: '3D Portfolio', img: '/projects/3d-portfolio.webp', url: 'https://react-3d-portfolio-m-albayati.netlify.app/', source: 'https://github.com/M-ALBAYATI/React.js_3D-Developer-Portfolio', tags: ['React', 'Three.js'] },
-  { title: 'Comfy Store', img: '/projects/store.webp', url: 'https://react-comfy-store-m-albayati.netlify.app/', source: 'https://github.com/M-ALBAYATI/React.js_Comfy-Store', tags: ['React', 'Redux Toolkit', 'React Router'] },
-  { title: 'Mix Master', img: '/projects/mix-master.webp', url: 'https://react-cocktails-m-albayati.netlify.app/', source: 'https://github.com/M-ALBAYATI/React.js_MixMaster-Project', tags: ['React', 'React Query', 'React Router'] },
-  { title: 'Tailwind Portfolio', img: '/projects/tailwind-portfolio.webp', url: 'https://react-tailwind-portfolio-m-albayati.netlify.app/', source: 'https://github.com/M-ALBAYATI/React.js_Tailwind-Portfolio', tags: ['React', 'Tailwind CSS'] },
-  { title: 'Gemini Clone', img: '/projects/gemini.webp', url: 'https://react-gemini-clone-m-albayati.netlify.app/', source: mini, tags: ['React', 'Gemini API'] },
-  { title: 'Contentful CMS', img: '/projects/contentful-cms.webp', url: 'https://react-contentful-m-albayati.netlify.app/', source: 'https://github.com/M-ALBAYATI/React.js_Contentful-CMS', tags: ['React', 'Contentful'] },
-  { title: 'Burger Website', img: '/projects/burger.jpg', url: 'https://react-burger-website-m-albayati.netlify.app/', source: 'https://github.com/M-ALBAYATI/React.js_Burger-Website', tags: ['React', 'MUI', 'React Router'] },
-  { title: 'Image Search', img: '/projects/search-image.jpg', url: 'https://react-image-search-m-albayati.netlify.app/', source: 'https://github.com/M-ALBAYATI/React.js_Search-Image-Project', tags: ['React', 'Axios', 'Unsplash API'] },
-  { title: 'Form Validation', img: '/projects/form.jpg', url: 'https://react-form-m-albayati.netlify.app/', source: 'https://github.com/M-ALBAYATI/React.js_Form-Project', tags: ['React', 'Formik', 'Yup'] },
+  { title: '3D Portfolio', date: '2024-04', img: '/projects/3d-portfolio.webp', url: 'https://react-3d-portfolio-m-albayati.netlify.app/', source: 'https://github.com/M-ALBAYATI/React.js_3D-Developer-Portfolio', tags: ['React', 'Three.js'] },
+  { title: 'Comfy Store', date: '2024-04', img: '/projects/store.webp', url: 'https://react-comfy-store-m-albayati.netlify.app/', source: 'https://github.com/M-ALBAYATI/React.js_Comfy-Store', tags: ['React', 'Redux Toolkit', 'React Router'] },
+  { title: 'Mix Master', date: '2024-04', img: '/projects/mix-master.webp', url: 'https://react-cocktails-m-albayati.netlify.app/', source: 'https://github.com/M-ALBAYATI/React.js_MixMaster-Project', tags: ['React', 'React Query', 'React Router'] },
+  { title: 'Tailwind Portfolio', date: '2024-04', img: '/projects/tailwind-portfolio.webp', url: 'https://react-tailwind-portfolio-m-albayati.netlify.app/', source: 'https://github.com/M-ALBAYATI/React.js_Tailwind-Portfolio', tags: ['React', 'Tailwind CSS'] },
+  { title: 'Gemini Clone', date: '2024-04', img: '/projects/gemini.webp', url: 'https://react-gemini-clone-m-albayati.netlify.app/', source: mini, tags: ['React', 'Gemini API'] },
+  { title: 'Contentful CMS', date: '2024-04', img: '/projects/contentful-cms.webp', url: 'https://react-contentful-m-albayati.netlify.app/', source: 'https://github.com/M-ALBAYATI/React.js_Contentful-CMS', tags: ['React', 'Contentful'] },
+  { title: 'Burger Website', date: '2024-01', img: '/projects/burger.jpg', url: 'https://react-burger-website-m-albayati.netlify.app/', source: 'https://github.com/M-ALBAYATI/React.js_Burger-Website', tags: ['React', 'MUI', 'React Router'] },
+  { title: 'Image Search', date: '2024-01', img: '/projects/search-image.jpg', url: 'https://react-image-search-m-albayati.netlify.app/', source: 'https://github.com/M-ALBAYATI/React.js_Search-Image-Project', tags: ['React', 'Axios', 'Unsplash API'] },
+  { title: 'Form Validation', date: '2024-01', img: '/projects/form.jpg', url: 'https://react-form-m-albayati.netlify.app/', source: 'https://github.com/M-ALBAYATI/React.js_Form-Project', tags: ['React', 'Formik', 'Yup'] },
 ]
 
 // Küçük alıştırma projeleri (açılır listede gösterilir)
@@ -407,10 +417,11 @@ export const miniProjects = [
   ['Cart', 'cart', 'https://react-cart-m-albayati.netlify.app/'],
   ['Unsplash Images', 'unsplash-images', 'https://react-unsplash-m-albayati.netlify.app/'],
 ]
-  .map(([title, slug, url]) => ({ title, img: `/projects/${slug}.webp`, url, source: mini }))
+  .map(([title, slug, url]) => ({ title, img: `/projects/${slug}.webp`, url, source: mini, date: '2024-03' }))
   .concat([
     {
       title: 'Bootstrap One Page',
+      date: '2024-01',
       img: '/projects/bootstrap-one-page.jpg',
       url: 'https://bootstrap-one-page-m-albayati.netlify.app/',
       source: 'https://github.com/M-ALBAYATI/one-page-project-bootstrap',

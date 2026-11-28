@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { FaGithub } from 'react-icons/fa'
-import { FiArrowUpRight, FiLock } from 'react-icons/fi'
+import { FiArrowUpRight, FiCpu, FiLock } from 'react-icons/fi'
 import { Tags } from './Section'
 
 // Öne çıkan proje bloğu: Atlas ve JobRadar aynı bileşeni kullanır.
@@ -19,6 +19,11 @@ const Featured = ({ id, t, media, brand, reverse = false, tinted = true }) => {
             <p className="kicker">{t.kicker}</p>
             <h2 className="sr-only">{t.name}</h2>
             {brand}
+            {t.ai && (
+              <p className="ai-badge">
+                <FiCpu aria-hidden="true" /> {t.ai}
+              </p>
+            )}
             <p className="featured-text">{t.text}</p>
             <dl className="featured-points">
               {t.points.map(([title, text]) => (
