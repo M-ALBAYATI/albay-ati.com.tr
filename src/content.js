@@ -129,7 +129,8 @@ export const ui = {
         ['Bildirim ve başvuru', 'Sabah özeti e-posta ve Telegram ile gelir; Claude ilana özel ön yazı ve form cevabı taslağı hazırlar.'],
       ],
       tags: ['Python 3.12', 'httpx', 'SQLite + FTS5', 'SQLAlchemy', 'Alembic', 'Streamlit', 'Playwright', 'Claude API'],
-      demo: 'Proje tanıtımı',
+      demo: 'Canlı ilanlar',
+      overview: 'Proje tanıtımı',
       source: 'Kaynak kod',
     },
     showcase: {
@@ -324,7 +325,8 @@ export const ui = {
         ['Alerts and applying', 'A morning digest arrives by email and Telegram; Claude drafts a tailored cover letter and form answers.'],
       ],
       tags: ['Python 3.12', 'httpx', 'SQLite + FTS5', 'SQLAlchemy', 'Alembic', 'Streamlit', 'Playwright', 'Claude API'],
-      demo: 'Project overview',
+      demo: 'Live listings',
+      overview: 'Project overview',
       source: 'Source code',
     },
     showcase: {
@@ -410,7 +412,8 @@ export const atlas = {
 }
 
 export const jobradar = {
-  demo: 'https://m-albayati.github.io/JobRadar/',
+  demo: 'https://m-albayati.github.io/JobRadar/ilanlar/',
+  overview: 'https://m-albayati.github.io/JobRadar/',
   source: 'https://github.com/M-ALBAYATI/JobRadar',
   shots: [
     { src: '/jobradar/bugun.jpg', alt: 'JobRadar — Bugün ekranı, bildiklerime göre sıralı ilanlar' },

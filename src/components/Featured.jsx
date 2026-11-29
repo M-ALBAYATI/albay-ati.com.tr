@@ -5,8 +5,8 @@ import { Tags } from './Section'
 
 // Öne çıkan proje bloğu: Atlas, JobRadar ve 3D Portfolio aynı bileşeni kullanır.
 // Üçü de "Projeler" bölümünde, tek başlık altında art arda durur.
-// media: { shots, demo?, source? }  —  brand: projenin kendi başlığı (Brands.jsx); yoksa adı yazılır
-// t: metinler (kicker, name, text, points, tags, ai?, demo?, source?, note?)
+// media: { shots, demo?, overview?, source? }  —  brand: projenin kendi başlığı (Brands.jsx); yoksa adı yazılır
+// t: metinler (kicker, name, text, points, tags, ai?, demo?, overview?, source?, note?)
 const Featured = ({ id, t, media, brand, reverse = false }) => {
   const [shot, setShot] = useState(0)
   const current = media.shots[shot]
@@ -45,6 +45,11 @@ const Featured = ({ id, t, media, brand, reverse = false }) => {
               {media.demo && (
                 <a className="btn btn-primary" href={media.demo} target="_blank" rel="noreferrer">
                   {t.demo} <FiArrowUpRight />
+                </a>
+              )}
+              {media.overview && (
+                <a className="btn btn-ghost" href={media.overview} target="_blank" rel="noreferrer">
+                  {t.overview}
                 </a>
               )}
               {media.source && (
