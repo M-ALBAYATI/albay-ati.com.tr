@@ -125,7 +125,7 @@ export const ui = {
       points: [
         ['Tarayıcılar', 'Workday, Oracle HCM, Lever, iCIMS, Kariyer.net ve LinkedIn gibi kaynaklar için bağlayıcılar; 100+ şirket, günde iki tur ve kapanan ilan doğrulaması.'],
         ['Akıllı sıralama', 'İlanlar bildiğim teknolojilere göre puanlanıyor; alan, kıdem ve stack sınıflandırması, emin olunmayan ilanlarda Claude ile ikinci görüş.'],
-        ['Panel', 'Tam metin arama, filtreler, şirket trendleri, ilan ömrü raporları ve kaynak sağlığı ekranları.'],
+        ['Panel', "Tam metin arama, filtreler, şirket trendleri, ilan ömrü raporları ve kaynak sağlığı ekranları. Piyasa analizi bir teknoloji için ilan sayısını, birlikte istenen teknolojileri, kıdem ve şehir dağılımını gösterir; istenirse Kariyer.net ve LinkedIn'i o an tarar."],
         ['Bildirim ve başvuru', 'Sabah özeti e-posta ve Telegram ile gelir; Claude ilana özel ön yazı ve form cevabı taslağı hazırlar.'],
       ],
       tags: ['Python 3.12', 'httpx', 'SQLite + FTS5', 'SQLAlchemy', 'Alembic', 'Streamlit', 'Playwright', 'Claude API'],
@@ -321,7 +321,7 @@ export const ui = {
       points: [
         ['Crawlers', 'Connectors for Workday, Oracle HCM, Lever, iCIMS, Kariyer.net, LinkedIn and more; 100+ companies, two runs a day and closed-posting checks.'],
         ['Smart ranking', 'Postings are scored by the technologies I know; area, seniority and stack classification, with a second opinion from Claude on uncertain ones.'],
-        ['Dashboard', 'Full-text search, filters, company trends, posting lifetime reports and source health screens.'],
+        ['Dashboard', 'Full-text search, filters, company trends, posting lifetime reports and source health screens. Market analysis shows posting counts, co-requested technologies, seniority and city for a technology, and can search Kariyer.net and LinkedIn on demand.'],
         ['Alerts and applying', 'A morning digest arrives by email and Telegram; Claude drafts a tailored cover letter and form answers.'],
       ],
       tags: ['Python 3.12', 'httpx', 'SQLite + FTS5', 'SQLAlchemy', 'Alembic', 'Streamlit', 'Playwright', 'Claude API'],
@@ -420,6 +420,7 @@ export const jobradar = {
     { src: '/jobradar/ilanlar-kart.jpg', alt: 'JobRadar — Tüm ilanlar, kart görünümü' },
     { src: '/jobradar/ilan-detay.jpg', alt: 'JobRadar — İlan detayı ve yapay zekâ özeti' },
     { src: '/jobradar/raporlar.jpg', alt: 'JobRadar — Şirket ve teknoloji trendi raporu' },
+    { src: '/jobradar/piyasa.jpg', alt: 'JobRadar — Piyasa analizi: .NET için ilanlar ve birlikte istenen teknolojiler' },
   ],
 }
 
